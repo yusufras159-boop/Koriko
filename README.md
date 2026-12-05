@@ -1,4 +1,4 @@
-# BOTW-KorokLeaf
+# BOTW-Koriko
 
 A Mali- and Dimensity-oriented fork of **BOTWRecompAndroid**, bringing *The Legend of Zelda: Breath of the Wild* (Nintendo Switch versions **1.0.0, 1.6.0, 1.8.2, and 1.9.0**) to mid-range and budget Android devices with tight memory budgets.
 
