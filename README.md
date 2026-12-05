@@ -21,7 +21,8 @@ While the upstream project was primarily developed and tested on flagship Snapdr
 ## Supported Platform
 
 - **Target:** Android (ARM64)
-- **Development Hosts:** Windows, Linux, or macOS with the Android SDK and NDK installed.
+- **Development Hosts:** Windows with the Android SDK and NDK installed.
+- **Test Device/Devices** Xiaomi 12T, Dimensity 8100-Ultra, 8 Gb ram
 
 ## Key Features (Inherited & Ongoing)
 
